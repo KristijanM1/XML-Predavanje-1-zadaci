@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <ime>Kristijan</ime>
+    <prezime>Mlinar</prezime>
+    <jmbag>0246124211</jmbag>
+    <datumRodenja>2004-02-14</datumRodenja>
+    <godStudija>2</godStudija>
+
+    <kontakt>
+        <email>kristijan@gmail.com</email>
+        <telefon>0925721592</telefon>
+    </kontakt>
+
+    <kolegiji>
+        <kolegij>
+            <naziv>Programiranje</naziv>
+            <imeProfesora>Bojan Nožica</imeProfesora>
+            <brEcts>6</brEcts>
+        </kolegij>
+        <kolegij>
+            <naziv>Podatkovna povezanost i digitalna infrastruktura</naziv>
+            <imeProfesora>Alen Šimec</imeProfesora>
+            <brEcts>5</brEcts>
+        </kolegij>
+        <kolegij>
+            <naziv>Programiranje Web Aplikacija</naziv>
+            <imeProfesora>Alen Šimec</imeProfesora>
+            <brEcts>5</brEcts>
+        </kolegij>
+    </kolegiji>
+</student>

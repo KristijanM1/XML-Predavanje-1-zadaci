@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <ime>Kristijan</ime>
+    <prezime>Mlinar</prezime>
+    <jmbag>0246124211</jmbag>
+    <datumRodenja>2004-02-14</datumRodenja>
+    <godStudija>2</godStudija>
+    <studijskiProgram>Organizacija i Informatizacija Ureda</studijskiProgram>
+    <adresa>
+        <ulica>Ulica Petra Svačića 127</ulica>
+        <grad>Bjelovar</grad>
+        <postanskiBroj>43000</postanskiBroj>
+    </adresa>
+</student>
